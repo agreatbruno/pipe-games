@@ -1,0 +1,8 @@
+# Local-only incoming material and agent instructions
+_incoming/
+
+# Local/editor/OS artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
