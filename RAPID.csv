@@ -1,3 +1,4 @@
 game_number,time_control,date,white,black,result,pipe_version,pipe_color,termination,stockfish_analysis,game_path
 0001,10+0,2026-12-21,Pipe 0.7.0,Pipe 0.4.3 _claude,1/2-1/2,0.7.0,White,Threefold repetition,yes,games/RAPID/10+0/game_0001/
 0002,10+0,2026-12-21,Pipe 0.4.3 _claude,Pipe 0.7.0-beta.1,1/2-1/2,0.7.0-beta.1,Black,Threefold repetition,yes,games/RAPID/10+0/game_0002/
+0003,10+0,2026-12-21,Pipe 0.7.0-beta.1,Pipe 0.4.3 _claude,0-1,0.7.0-beta.1,White,Checkmate,yes,games/RAPID/10+0/game_0003/
